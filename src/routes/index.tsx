@@ -483,12 +483,15 @@ function InvoiceForm({ mode, invoice, errors, onChange, onClose, onSaveDraft, on
               <InputBlock label="Invoice Date" type="date" icon={<CalendarDays aria-hidden="true" />} value={invoice.createdAt} error={errors.createdAt} onChange={(value) => setField("createdAt", value)} />
               <label className="field-block">
                 <span>Payment Terms</span>
-                <select value={invoice.paymentTerms} onChange={(event) => setField("paymentTerms", Number(event.target.value))}>
-                  <option value={1}>Net 1 Day</option>
-                  <option value={7}>Net 7 Days</option>
-                  <option value={14}>Net 14 Days</option>
-                  <option value={30}>Net 30 Days</option>
-                </select>
+                <div className="field-shell select-shell">
+                  <select value={invoice.paymentTerms} onChange={(event) => setField("paymentTerms", Number(event.target.value))}>
+                    <option value={1}>Net 1 Day</option>
+                    <option value={7}>Net 7 Days</option>
+                    <option value={14}>Net 14 Days</option>
+                    <option value={30}>Net 30 Days</option>
+                  </select>
+                  <ChevronDown aria-hidden="true" />
+                </div>
               </label>
             </div>
             <InputBlock label="Project Description" value={invoice.description} error={errors.description} onChange={(value) => setField("description", value)} />
