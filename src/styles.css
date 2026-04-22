@@ -45,34 +45,34 @@
 
 :root {
   --radius: 0.5rem;
-  --background: oklch(0.975 0.006 277);
-  --foreground: oklch(0.19 0.035 272);
+  --background: oklch(0.985 0.002 247);
+  --foreground: oklch(0.17 0.034 276);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.19 0.035 272);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.19 0.035 272);
-  --primary: oklch(0.63 0.215 285);
+  --primary: oklch(0.612 0.218 287);
   --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.954 0.011 272);
-  --secondary-foreground: oklch(0.36 0.053 272);
-  --muted: oklch(0.944 0.012 272);
-  --muted-foreground: oklch(0.56 0.065 274);
+  --secondary: oklch(0.939 0.031 274);
+  --secondary-foreground: oklch(0.45 0.092 277);
+  --muted: oklch(0.926 0.033 274);
+  --muted-foreground: oklch(0.571 0.073 274);
   --accent: oklch(0.92 0.04 283);
   --accent-foreground: oklch(0.39 0.13 283);
   --destructive: oklch(0.64 0.214 25);
   --destructive-foreground: oklch(1 0 0);
-  --border: oklch(0.89 0.018 274);
-  --input: oklch(0.89 0.018 274);
-  --ring: oklch(0.63 0.215 285);
+  --border: oklch(0.884 0.033 274);
+  --input: oklch(0.884 0.033 274);
+  --ring: oklch(0.612 0.218 287);
   --sidebar: oklch(0.31 0.052 269);
   --sidebar-foreground: oklch(1 0 0);
   --sidebar-accent: oklch(0.24 0.049 269);
   --sidebar-border: oklch(1 0 0 / 12%);
-  --invoice-page: oklch(0.975 0.006 277);
-  --invoice-purple: oklch(0.63 0.215 285);
+  --invoice-page: oklch(0.985 0.002 247);
+  --invoice-purple: oklch(0.612 0.218 287);
   --invoice-purple-foreground: oklch(1 0 0);
   --invoice-ink: oklch(0.19 0.035 272);
-  --invoice-soft: oklch(0.961 0.009 272);
+  --invoice-soft: oklch(0.939 0.031 274);
   --status-paid: oklch(0.67 0.16 164);
   --status-paid-bg: oklch(0.96 0.035 164);
   --status-pending: oklch(0.72 0.18 61);
@@ -82,34 +82,34 @@
 }
 
 .dark {
-  --background: oklch(0.16 0.038 270);
+  --background: oklch(0.136 0.031 276);
   --foreground: oklch(0.97 0.008 272);
-  --card: oklch(0.23 0.044 270);
+  --card: oklch(0.215 0.04 276);
   --card-foreground: oklch(0.97 0.008 272);
-  --popover: oklch(0.23 0.044 270);
+  --popover: oklch(0.215 0.04 276);
   --popover-foreground: oklch(0.97 0.008 272);
-  --primary: oklch(0.68 0.2 285);
+  --primary: oklch(0.612 0.218 287);
   --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.29 0.046 270);
+  --secondary: oklch(0.27 0.041 276);
   --secondary-foreground: oklch(0.96 0.012 272);
-  --muted: oklch(0.29 0.046 270);
+  --muted: oklch(0.27 0.041 276);
   --muted-foreground: oklch(0.73 0.047 275);
   --accent: oklch(0.35 0.075 278);
   --accent-foreground: oklch(0.96 0.012 272);
   --destructive: oklch(0.66 0.21 25);
   --destructive-foreground: oklch(1 0 0);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.68 0.2 285);
+  --border: oklch(0.32 0.044 276);
+  --input: oklch(0.32 0.044 276);
+  --ring: oklch(0.612 0.218 287);
   --sidebar: oklch(0.12 0.028 270);
   --sidebar-foreground: oklch(0.97 0.008 272);
   --sidebar-accent: oklch(0.19 0.04 270);
   --sidebar-border: oklch(1 0 0 / 10%);
-  --invoice-page: oklch(0.16 0.038 270);
-  --invoice-purple: oklch(0.68 0.2 285);
+  --invoice-page: oklch(0.136 0.031 276);
+  --invoice-purple: oklch(0.612 0.218 287);
   --invoice-purple-foreground: oklch(1 0 0);
   --invoice-ink: oklch(0.97 0.008 272);
-  --invoice-soft: oklch(0.23 0.044 270);
+  --invoice-soft: oklch(0.215 0.04 276);
   --status-paid-bg: oklch(0.26 0.064 164);
   --status-pending-bg: oklch(0.28 0.06 72);
   --status-draft-bg: oklch(0.29 0.046 270);
@@ -214,12 +214,14 @@
 .three-col { grid-template-columns: repeat(3, 1fr); }
 .field-block { display: grid; gap: 10px; color: var(--muted-foreground); font-size: 13px; font-weight: 600; }
 .field-shell { position: relative; }
-.field-shell svg { position: absolute; right: 16px; top: 50%; width: 18px; height: 18px; transform: translateY(-50%); color: var(--muted-foreground); pointer-events: none; }
-.field-block input, .field-block select { width: 100%; min-height: 48px; border: 1px solid var(--input); border-radius: 4px; background: var(--card); color: var(--foreground); padding: 0 20px; font-weight: 700; transition: border-color .2s ease; }
+.field-shell svg { position: absolute; right: 16px; top: 50%; width: 18px; height: 18px; transform: translateY(-50%); color: var(--invoice-purple); pointer-events: none; }
+.field-block input, .field-block select { width: 100%; min-height: 48px; border: 1px solid var(--input); border-radius: 4px; background: var(--card); color: var(--foreground); padding: 0 20px; font-weight: 700; box-shadow: 0 10px 20px color-mix(in oklab, var(--foreground) 2%, transparent); transition: border-color .2s ease, box-shadow .2s ease; }
+.field-block select { appearance: none; padding-right: 48px; }
 .field-block input:hover, .field-block select:hover { border-color: var(--invoice-purple); }
+.field-block input:focus, .field-block select:focus { border-color: var(--invoice-purple); box-shadow: 0 0 0 1px var(--invoice-purple); }
 .field-block input[type="date"] { padding-right: 46px; }
 .has-error > span, .field-error, .field-block small { color: var(--destructive); }
-.has-error input { border-color: var(--destructive); }
+.has-error input, .has-error select { border-color: var(--destructive); }
 .item-edit-row { display: grid; grid-template-columns: 1fr 52px 112px 92px 32px; align-items: start; gap: 16px; }
 .item-total { display: grid; gap: 20px; padding-top: 2px; color: var(--muted-foreground); font-size: 13px; font-weight: 700; }
 .item-total strong { color: var(--muted-foreground); font-size: 15px; }
