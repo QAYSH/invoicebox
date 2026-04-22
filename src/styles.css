@@ -214,12 +214,14 @@
 .three-col { grid-template-columns: repeat(3, 1fr); }
 .field-block { display: grid; gap: 10px; color: var(--muted-foreground); font-size: 13px; font-weight: 600; }
 .field-shell { position: relative; }
-.field-shell svg { position: absolute; right: 16px; top: 50%; width: 18px; height: 18px; transform: translateY(-50%); color: var(--muted-foreground); pointer-events: none; }
-.field-block input, .field-block select { width: 100%; min-height: 48px; border: 1px solid var(--input); border-radius: 4px; background: var(--card); color: var(--foreground); padding: 0 20px; font-weight: 700; transition: border-color .2s ease; }
+.field-shell svg { position: absolute; right: 16px; top: 50%; width: 18px; height: 18px; transform: translateY(-50%); color: var(--invoice-purple); pointer-events: none; }
+.field-block input, .field-block select { width: 100%; min-height: 48px; border: 1px solid var(--input); border-radius: 4px; background: var(--card); color: var(--foreground); padding: 0 20px; font-weight: 700; box-shadow: 0 10px 20px color-mix(in oklab, var(--foreground) 2%, transparent); transition: border-color .2s ease, box-shadow .2s ease; }
+.field-block select { appearance: none; padding-right: 48px; }
 .field-block input:hover, .field-block select:hover { border-color: var(--invoice-purple); }
+.field-block input:focus, .field-block select:focus { border-color: var(--invoice-purple); box-shadow: 0 0 0 1px var(--invoice-purple); }
 .field-block input[type="date"] { padding-right: 46px; }
 .has-error > span, .field-error, .field-block small { color: var(--destructive); }
-.has-error input { border-color: var(--destructive); }
+.has-error input, .has-error select { border-color: var(--destructive); }
 .item-edit-row { display: grid; grid-template-columns: 1fr 52px 112px 92px 32px; align-items: start; gap: 16px; }
 .item-total { display: grid; gap: 20px; padding-top: 2px; color: var(--muted-foreground); font-size: 13px; font-weight: 700; }
 .item-total strong { color: var(--muted-foreground); font-size: 15px; }
