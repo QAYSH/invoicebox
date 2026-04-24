@@ -21,7 +21,8 @@ export function InvoiceList({ invoices, onSelect }: { invoices: Invoice[]; onSel
           >
             <button type="button" className="invoice-row w-full cursor-pointer" onClick={() => onSelect(invoice.id)}>
               <strong><span>#</span>{invoice.id}</strong>
-              <span>Due {formatDate(invoice.paymentDue)}</span>
+              <span className="desktop-only">{formatDate(invoice.paymentDue)}</span>
+              <span className="mobile-only">Due {formatDate(invoice.paymentDue)}</span>
               <span>{invoice.clientName || "Unnamed client"}</span>
               <b>{formatCurrency(getInvoiceTotal(invoice))}</b>
               <StatusBadge status={invoice.status} />

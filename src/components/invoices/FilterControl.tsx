@@ -8,7 +8,7 @@ export function FilterControl({ filter, onFilterChange }: { filter: FilterStatus
   return (
     <DropdownMenu>
       <DropdownMenuTrigger className="flex items-center gap-3 list-none font-bold text-[13px] border-none bg-transparent outline-none cursor-pointer data-[state=open]:[&>svg]:rotate-180">
-        Filter by status <ChevronDown className="w-4 h-4 text-[var(--invoice-purple)] transition-transform duration-200" aria-hidden="true" />
+        Filter <span className="desktop-only ml-1">by status</span> <ChevronDown className="w-4 h-4 text-[var(--invoice-purple)] transition-transform duration-200" aria-hidden="true" />
       </DropdownMenuTrigger>
       <DropdownMenuContent align="center" className="w-48 p-4 border-none rounded-lg shadow-2xl bg-popover">
         {statuses.map((status) => (

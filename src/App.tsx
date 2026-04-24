@@ -156,7 +156,7 @@ export default function App() {
                   <FilterControl filter={filter} onFilterChange={setFilter} />
                   <button type="button" className="primary-action" onClick={openNewInvoice}>
                     <span><Plus aria-hidden="true" /></span>
-                    <strong>New Invoice</strong>
+                    <strong>New <span className="desktop-only">Invoice</span></strong>
                   </button>
                 </div>
               </header>
